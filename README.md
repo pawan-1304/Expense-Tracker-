@@ -1,1 +1,1 @@
-# Expense-Tracker-
+# Student Management System
